@@ -3,6 +3,8 @@
 **Never miss a great moment again.**  
 Action Replay is a lightweight Android screen-replay app that continuously keeps a rolling buffer of your screen in the background and lets you save your last moments with a single tap—even after the action has already happened.
 
+🌐 **Official Website / الموقع الرسمي:** [https://actionreplay.pages.dev/](https://actionreplay.pages.dev/)
+
 ---
 
 ## English
@@ -24,6 +26,10 @@ Action Replay is a lightweight Android screen-replay app that continuously keeps
 2. **Configure Your Preferences:** Choose your preferred **Resolution**, **FPS**, **Bitrate**, **Audio Source**, and **Buffer Duration**.
 3. **Start the Replay Buffer:** Tap **Start** in the app or use the **Quick Settings Tile**.
 4. **Save Your Moments:** Whenever something worth keeping happens, tap the **Floating Edge Arrow Handle** (or the Quick Settings save action) to instantly save the last moments to your device.
+
+### 🔗 Official Links
+
+- **Official Website:** [https://actionreplay.pages.dev/](https://actionreplay.pages.dev/)
 
 ---
 
@@ -49,3 +55,7 @@ Action Replay is a lightweight Android screen-replay app that continuously keeps
 2. **ضبط الإعدادات:** اختر **الدقة**، و**معدل الإطارات (FPS)**، و**معدل البت (Bitrate)**، و**مصدر الصوت**، و**مدة الحفظ** المناسبة لك.
 3. **بدء التشغيل:** اضغط على **تشغيل** داخل التطبيق أو عبر **زر الإعدادات السريعة**.
 4. **احفظ لحظاتك:** عند حدوث أي لقطة تستحق الحفظ، اضغط على **المقبض العائم على حافة الشاشة** (أو زر الحفظ في الإعدادات السريعة) ليتم حفظ آخر اللحظات فوراً على جهازك.
+
+### 🔗 الروابط الرسمية
+
+- **الموقع الرسمي:** [https://actionreplay.pages.dev/](https://actionreplay.pages.dev/)
